@@ -1,0 +1,1 @@
+A Program to show how to configure simple spring boot TaskScheduler and how to configure oneTime task, fixedDelay task, fixedRate task:

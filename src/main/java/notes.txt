@@ -1,0 +1,30 @@
+A Program to show how to configure simple spring boot TaskScheduler and how to configure oneTime task, fixedDelay task, fixedRate task:
+Programs:
+* SpringBootSchedulerApplication9Application.java
+* SchedulerRunner.java
+* SchedulerService.java
+* SchedulerServiceImpl.java
+* SchedulerConfig.java
+* Task1.java
+* Task2.java
+* Task3.java
+* Task4.java
+Notes:
+
+Output:
+From Task2 class: Timestamp: Sun Sep 28 10:37:45 IST 2025, ThreadName: custom-scheduler-2
+From Task1 class: Timestamp: Sun Sep 28 10:37:45 IST 2025, ThreadName: custom-scheduler-1
+From Task4 class: Timestamp: Sun Sep 28 10:37:45 IST 2025, ThreadName: custom-scheduler-4
+From Task3 class: Timestamp: Sun Sep 28 10:37:45 GMT+05:30 2025, ThreadName: custom-scheduler-3
+From main method in SpringBootSchedulerApplication9Application class.
+From Task3 class: Timestamp: Sun Sep 28 10:37:51 GMT+05:30 2025, ThreadName: custom-scheduler-3
+From Task2 class: Timestamp: Sun Sep 28 10:37:53 GMT+05:30 2025, ThreadName: custom-scheduler-4
+From Task3 class: Timestamp: Sun Sep 28 10:37:57 GMT+05:30 2025, ThreadName: custom-scheduler-2
+From Task4 class: Timestamp: Sun Sep 28 10:38:00 GMT+05:30 2025, ThreadName: custom-scheduler-1
+From Task2 class: Timestamp: Sun Sep 28 10:38:01 GMT+05:30 2025, ThreadName: custom-scheduler-5
+From Task3 class: Timestamp: Sun Sep 28 10:38:03 GMT+05:30 2025, ThreadName: custom-scheduler-3
+From Task3 class: Timestamp: Sun Sep 28 10:38:09 GMT+05:30 2025, ThreadName: custom-scheduler-3
+From Task2 class: Timestamp: Sun Sep 28 10:38:09 GMT+05:30 2025, ThreadName: custom-scheduler-1
+From Task4 class: Timestamp: Sun Sep 28 10:38:15 GMT+05:30 2025, ThreadName: custom-scheduler-2
+From Task3 class: Timestamp: Sun Sep 28 10:38:15 GMT+05:30 2025, ThreadName: custom-scheduler-5
+From Task2 class: Timestamp: Sun Sep 28 10:38:17 GMT+05:30 2025, ThreadName: custom-scheduler-3
